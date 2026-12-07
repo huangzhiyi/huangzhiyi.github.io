@@ -1,0 +1,200 @@
+<!doctype html><html lang=zh><meta charset=utf-8><meta name=viewport content="width=device-width"><title>使用WorkBuddy完成编程项目 | AI 工具安装部署 | Heis</title><meta name=generator content="Hugo Eureka 0.8.4"><link rel=preconnect href=https://cdn.jsdelivr.net crossorigin><link rel=stylesheet href=https://cdn.jsdelivr.net/npm/@fontsource/noto-sans-sc@5.3.0/400.css media=print onload="this.media='all';this.onload=null" crossorigin><link rel=stylesheet href=https://cdn.jsdelivr.net/npm/@fontsource/noto-sans-sc@5.3.0/700.css media=print onload="this.media='all';this.onload=null" crossorigin><link rel=stylesheet href=/css/eureka.min.css><script defer src=/js/eureka.min.js></script><script src=/static/js/jquery-3.6.0.min.js></script><script src=/static/js/heis.js?230321></script><link rel=stylesheet href=/static/css/heis.css?260929 media=all onload="this.media='all';this.onload=null" crossorigin><link rel=stylesheet href=/static/css/print.css?230413 media=print crossorigin><link rel=stylesheet href=/static/css/highlight-css/solarized-light.min.css media=print onload="this.media='all';this.onload=null" crossorigin><script defer src=/static/js/highlight.min.js crossorigin></script><script defer src=https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@5.14.0/js/all.min.js integrity="sha256-uNYoXefWRqv+PsIF/OflNmwtKM4lStn9yrz2gVl6ymo=" crossorigin></script><script defer src=/static/js/highlightjs-line-numbers.min.js></script><link rel=icon type=image/png sizes=32x32 href=/images/icon_huddfe7d1590fd89155f46b33625956ea5_4357_32x32_fill_box_center_2.png><link rel=apple-touch-icon sizes=180x180 href=/images/icon_huddfe7d1590fd89155f46b33625956ea5_4357_180x180_fill_box_center_2.png><meta name=description content="WorkBuddy下载安装与提示词实战教程：一键部署JDK、Maven、MySQL，并生成SpringBoot Web项目"><script type=application/ld+json>{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"系列文章","item":"/docs/"},{"@type":"ListItem","position":2,"name":"AI 工具安装部署","item":"/docs/ai-tools/"},{"@type":"ListItem","position":3,"name":"使用WorkBuddy完成编程项目","item":"/docs/ai-tools/ai-03-workbuddy/"}]}</script><script type=application/ld+json>{"@context":"https://schema.org","@type":"Article","mainEntityOfPage":{"@type":"WebPage","@id":"/docs/ai-tools/ai-03-workbuddy/"},"headline":"使用WorkBuddy完成编程项目 | AI 工具安装部署 | Heis","datePublished":"2026-08-20T00:00:00+00:00","dateModified":"2026-08-20T00:00:00+00:00","wordCount":4478,"publisher":{"@type":"Person","name":"C. Wang","logo":{"@type":"ImageObject","url":"/images/icon.png"}},"description":"WorkBuddy下载安装与提示词实战教程：一键部署JDK、Maven、MySQL，并生成SpringBoot Web项目"}</script><meta property="og:title" content="使用WorkBuddy完成编程项目 | AI 工具安装部署 | Heis"><meta property="og:type" content="article"><meta property="og:image" content="/images/icon.png"><meta property="og:url" content="/docs/ai-tools/ai-03-workbuddy/"><meta property="og:description" content="WorkBuddy下载安装与提示词实战教程：一键部署JDK、Maven、MySQL，并生成SpringBoot Web项目"><meta property="og:locale" content="zh"><meta property="og:site_name" content="Heis"><meta property="article:published_time" content="2026-08-20T00:00:00+00:00"><meta property="article:modified_time" content="2026-08-20T00:00:00+00:00"><meta property="article:section" content="docs"><meta property="article:tag" content="AI"><meta property="article:tag" content="人工智能"><meta property="article:tag" content="workbuddy"><meta property="og:see_also" content="/docs/ai-tools/ai-01-codex-ccswitch/"><meta property="og:see_also" content="/docs/ai-tools/ai-02-trae-set-up/"><script>var _hmt=_hmt||[];(function(){var hm=document.createElement("script");hm.src="https://hm.baidu.com/hm.js?f58b6a2675cf52000232edb4d109eccc";var s=document.getElementsByTagName("script")[0];s.parentNode.insertBefore(hm,s);})();</script><body class="flex flex-col min-h-screen"><header id=headerctn class="fixed flex items-center w-full pl-scrollbar z-50 bg-secondary-bg shadow-sm"><div class="w-full max-w-screen-2xl mx-auto"><script>let storageColorScheme=localStorage.getItem("lightDarkMode")
+if(((storageColorScheme=='Auto'||storageColorScheme==null)&&window.matchMedia("(prefers-color-scheme: dark)").matches)||storageColorScheme=="Dark"){document.getElementsByTagName('html')[0].classList.add('dark')}</script><nav class="flex items-center justify-between flex-wrap px-4 py-4 md:py-0"><a href=/ class="mr-6 text-primary-text text-xl font-bold">Heis</a>
+<button id=navbar-btn class="md:hidden flex items-center px-3 py-2" aria-label="Open Navbar">
+<i class="fas fa-bars"></i></button><div id=target class="hidden block md:flex md:flex-grow md:justify-between md:items-center w-full md:w-auto text-primary-text z-20"><div class="md:flex md:h-16 text-sm md:flex-grow pb-4 md:pb-0 border-b md:border-b-0"><a href=/posts/ class="block mt-4 md:inline-block md:mt-0 md:h-(16-4px) md:leading-(16-4px) box-border md:border-t-2 md:border-b-2 border-transparent mr-4">文章</a>
+<a href=/docs/ class="block mt-4 md:inline-block md:mt-0 md:h-(16-4px) md:leading-(16-4px) box-border md:border-t-2 md:border-b-2 selected-menu-item mr-4">系列</a></div><div class=flex><div class="relative pt-4 md:pt-0"><div class="cursor-pointer hover:text-eureka" id=lightDarkMode><i class="fas fa-adjust"></i></div><div class="fixed hidden inset-0 opacity-0 h-full w-full cursor-default z-30" id=is-open></div><div class="absolute flex flex-col left-0 md:left-auto right-auto md:right-0 hidden bg-secondary-bg w-48 rounded py-2 border border-tertiary-bg cursor-pointer z-40" id=lightDarkOptions><span class="px-4 py-1 hover:text-eureka" name=Light>浅色</span>
+<span class="px-4 py-1 hover:text-eureka" name=Dark>深色</span>
+<span class="px-4 py-1 hover:text-eureka" name=Auto>自动</span></div></div></div></div><div class="fixed hidden inset-0 opacity-0 h-full w-full cursor-default z-0" id=is-open-mobile></div></nav><script>let element=document.getElementById('lightDarkMode')
+if(storageColorScheme==null||storageColorScheme=='Auto'){document.addEventListener('DOMContentLoaded',()=>{window.matchMedia("(prefers-color-scheme: dark)").addEventListener('change',switchDarkMode)})}else if(storageColorScheme=="Light"){element.firstElementChild.classList.remove('fa-adjust')
+element.firstElementChild.setAttribute("data-icon",'sun')
+element.firstElementChild.classList.add('fa-sun')}else if(storageColorScheme=="Dark"){element.firstElementChild.classList.remove('fa-adjust')
+element.firstElementChild.setAttribute("data-icon",'moon')
+element.firstElementChild.classList.add('fa-moon')}
+document.addEventListener('DOMContentLoaded',()=>{getcolorscheme();switchBurger();});</script></div></header><main class="flex-grow pt-16"><div class=pl-scrollbar><div class="w-full max-w-screen-2xl md:px-4 xl:px-8 mx-auto"><div id=doc-container class=lg:pt-10><div class="flex flex-col lg:flex-row bg-secondary-bg md:rounded"><aside id=doc-sidebar class="w-full lg:w-72 2xl:w-80 lg:flex-none lg:border-r border-tertiary-bg"><div class="lg:sticky lg:top-16 py-2 lg:py-6"><div id=sidebar-title class="lg:hidden flex items-center justify-between mx-4 mt-3 px-3 py-3 border rounded cursor-pointer select-none bg-primary-bg text-tertiary-text"><span class=font-semibold>目录</span>
+<i class="fas fa-caret-right ml-1"></i></div><div id=sidebar-toc class="hidden lg:block overflow-y-auto px-4 pt-2 pb-4 mx-4 mb-3 rounded-b border border-t-0 lg:mx-0 lg:mb-0 lg:rounded-none lg:border-0 lg:pb-6 lg:pr-3 lg:pl-4 lg:max-h-doc-sidebar bg-primary-bg lg:bg-transparent"><div class="flex flex-wrap items-center px-2 py-2 lg:px-0 bg-secondary-bg lg:bg-primary-bg rounded"><a class=hover:text-eureka href=/docs/ai-tools/>AI 工具安装部署</a></div><ul class="pl-4 lg:px-2"><li class=py-2><div><a class=hover:text-eureka href=/docs/ai-tools/ai-02-trae-set-up/>安装和使用Trae入门教程</a></div></li><li class=py-2><div><a class=hover:text-eureka href=/docs/ai-tools/ai-01-codex-ccswitch/>Codex、Codex Cli安装，接入DeepSeek V4进行编程</a></div></li><li class=py-2><div><a class="text-eureka hover:text-eureka" href=/docs/ai-tools/ai-03-workbuddy/>使用WorkBuddy完成编程项目</a></div></li></ul></div></div></aside><div class="flex flex-col xl:flex-row flex-1 w-full min-w-0"><div id=doc-tit class="w-full min-w-0 max-w-5xl mx-auto px-4 pt-5 pb-8 md:px-8 md:pt-8 lg:px-8 2xl:px-10"><h1 class="font-bold text-3xl md:text-4xl leading-tight text-primary-text">使用WorkBuddy完成编程项目</h1><div class="flex flex-wrap flex-row items-center mt-2 text-tertiary-text"><div class="mr-6 my-2"><i class="fas fa-calendar mr-1"></i><span>2026-08-20</span></div><div class="mr-6 my-2"><i class="fas fa-clock mr-1"></i><span>9分钟阅读时长</span></div><div class="mr-6 my-2"><i class="fas fa-folder mr-1"></i><a href=/categories/ai%E5%B7%A5%E5%85%B7/ class=hover:text-eureka>AI工具</a></div></div><div class=content><p>前面两篇我们介绍了 Codex Cli 和 Trae，它们本质上是「AI 辅助写代码的 IDE / 命令行工具」。这一篇要介绍的 <strong>WorkBuddy</strong> 不太一样：它是腾讯出品的<strong>全场景 AI Agent 办公工作台</strong>，你只要把要求说清楚，它会自主规划步骤、调用工具、在本机执行命令、创建文件，最后把过程和结果都交给你审核。</p><p>换句话说，它不只会写代码，还能<strong>帮你装软件、配环境变量、启动服务、跑通项目</strong>。本文就用一个完整的新手任务做演示：从下载安装 WorkBuddy 开始，全程只用提示词，依次完成 JDK、Maven、MySQL 的开发环境部署，最后生成一个 Spring Boot Web 项目并运行起来。整个过程不需要你手动敲一条安装命令。</p><h1 id=一下载安装-workbuddy附邀请链接>一、下载安装 WorkBuddy（附邀请链接）</h1><h2 id=1-通过邀请链接下载领取新人积分>1. 通过邀请链接下载，领取新人积分</h2><p>点击下面的邀请链接打开 WorkBuddy 官方页面，注册并下载桌面端，双方都能拿到积分奖励：</p><p><a href="https://www.workbuddy.cn/events/invite?inviteCode=h4wsuwx9r" target=_blank><a href="https://www.workbuddy.cn/events/invite?inviteCode=h4wsuwx9r">https://www.workbuddy.cn/events/invite?inviteCode=h4wsuwx9r</a></a></p><p>，在页面点击下载 WorkBuddy。</p><p><img src=/static/img/ai-tools/ss-2026-11-20_11-12-39.webp alt></p><p>邀请活动的主要规则（以页面实时显示为准）：</p><table><thead><tr><th>触发条件</th><th>邀约人获得</th><th>好友获得</th></tr></thead><tbody><tr><td>好友首次注册，并完成一次对话或任务</td><td>50 积分</td><td><strong>2,000 积分</strong></td></tr><tr><td>好友注册后 7 天内活跃满 3 天</td><td>再加 100 积分</td><td>—</td></tr><tr><td>好友受邀后 30 天内首次付费升级</td><td>再加 500 积分</td><td>500 积分</td></tr><tr><td>分享 WorkBuddy 生成的产物，同一链接满 3 位用户查看</td><td>30 积分（每账号限一次）</td><td>—</td></tr></tbody></table><p>积分用于调用 AI 能力，做下面这些环境部署和项目生成的任务完全够用。</p><h2 id=2-选择对应系统的版本>2. 选择对应系统的版本</h2><p>WorkBuddy 支持全平台，编程项目<strong>建议使用桌面端</strong>（功能最完整，能直接操作本机文件和终端）：</p><table><thead><tr><th>平台</th><th>下载方式</th></tr></thead><tbody><tr><td>Windows</td><td>页面点击「Windows 适用于 Windows」下载安装包</td></tr><tr><td>macOS</td><td>页面点击「Mac OS 适用于 macOS」下载 dmg</td></tr><tr><td>Linux</td><td>统信 UOS / 银河麒麟，请到系统应用商店下载</td></tr><tr><td>鸿蒙电脑版</td><td>前往华为应用市场下载</td></tr><tr><td>移动端</td><td>iOS / Android / 鸿蒙手机版扫码下载，或微信扫码体验小程序</td></tr></tbody></table><blockquote><p>提示：本文后续命令以 <strong>Windows</strong> 为例，macOS / Linux 只需在提示词里注明系统，WorkBuddy 会自动改用 <code>brew</code>、<code>apt</code> 等对应命令。</p></blockquote><h2 id=3-安装与登录>3. 安装与登录</h2><ol><li>Windows：双击下载好的 <code>.exe</code>，按向导一路「下一步」完成安装；macOS：打开 dmg，把 WorkBuddy 拖进「应用程序」文件夹。</li><li>启动客户端，按界面提示完成登录（登录后才可正常使用 AI 能力）。</li><li>首次进入会有基础设置向导，主题、语言按个人习惯选择即可。
+<img src=/static/img/ai-tools/ss-2026-11-20_11-24-02.webp alt></li></ol><h2 id=4-开始之前两个关键设置>4. 开始之前：两个关键设置</h2><p><strong>① 准备一个专门的工作目录</strong></p><p>WorkBuddy 是在「当前工作区」里干活的。建议先新建一个空文件夹（路径不要带中文和空格），例如：</p><pre><code class=language-text>D:\workspaces\workbuddy-java-demo
+</code></pre><p>在 WorkBuddy 里打开这个文件夹，后面生成的所有文件、项目都会落在里面，方便查看和管理。</p><h1 id=二第一句提示词部署-java-开发环境jdk>二、第一句提示词：部署 Java 开发环境（JDK）</h1><h2 id=1-复制这段提示词发给-workbuddy>1. 复制这段提示词发给 WorkBuddy</h2><pre><code class=language-text>请帮我在这台电脑上配置 Java 开发环境，要求如下：
+1. 先检查是否已安装 JDK（执行 java -version、javac -version），把结果告诉我。
+2. 如果未安装或版本低于 17，请安装 JDK 17（LTS 版本），优先使用系统包管理器
+   （Windows 用 winget，macOS 用 brew），并告诉我实际安装路径。
+3. 配置环境变量：新增 JAVA_HOME 指向 JDK 安装目录，并在 Path 中加入 %JAVA_HOME%\bin。
+4. 配置完成后重新验证，把 java -version、javac -version 的输出贴给我。
+5. 最后在当前目录生成 env-check.md，记录 JDK 版本、安装路径和验证命令。
+注意：需要管理员权限的操作先让我确认；不要删除我电脑上已有的其他 JDK。
+</code></pre><h2 id=2-workbuddy-会自动完成什么>2. WorkBuddy 会自动完成什么</h2><p>发出提示词后，它会自己拆任务并逐步执行，每一步的过程都能在对话里看到：</p><ol><li>执行 <code>java -version</code> 判断现状；</li><li>若缺少 JDK，调用终端执行 <code>winget install --id EclipseAdoptium.Temurin.17.JDK</code> 之类的安装命令；</li><li>写入 <code>JAVA_HOME</code>、更新 <code>Path</code>；</li><li>重新打开终端验证输出；</li><li>生成 <code>env-check.md</code> 交付清单。</li></ol><p>如果某一步失败（例如网络超时、权限不足），它通常会自行换方案重试，并把失败原因告诉你，不需要你复制报错去搜索。</p><h2 id=3-验证结果>3. 验证结果</h2><p>它给出的验证命令和输出大致如下：</p><pre><code class=language-bat>java -version
+javac -version
+echo %JAVA_HOME%
+</code></pre><pre><code class=language-text>openjdk version &quot;17.0.x&quot; 2024-xx-xx
+OpenJDK Runtime Environment Temurin-17.0.x+x (build 17.0.x+x)
+OpenJDK 64-Bit Server VM Temurin-17.0.x+x (build 17.0.x+x, mixed mode)
+javac 17.0.x
+</code></pre><p>能打印出版本号，说明 JDK 已经可用。若 <code>echo %JAVA_HOME%</code> 为空，直接回一句「JAVA_HOME 没生效，请帮我修复并重新验证」即可。</p><h1 id=三第二句提示词安装-maven-并配置国内镜像>三、第二句提示词：安装 Maven 并配置国内镜像</h1><h2 id=1-提示词>1. 提示词</h2><pre><code class=language-text>请帮我安装并配置 Maven，要求如下：
+1. 先检查是否已安装（mvn -v），未安装则安装 Maven 3.9.x 稳定版，
+   优先使用包管理器（Windows: winget，macOS: brew）。
+2. 配置 MAVEN_HOME 环境变量，并把 %MAVEN_HOME%\bin 加入 Path。
+3. 在用户目录的 .m2/settings.xml 中配置阿里云公共仓库镜像
+   https://maven.aliyun.com/repository/public ，加速依赖下载；
+   如果文件已存在，先备份再修改，不要覆盖我原有的配置。
+4. 执行 mvn -v 验证，把输出贴给我。
+5. 把 Maven 版本、安装路径追加写入 env-check.md。
+</code></pre><h2 id=2-镜像配置片段>2. 镜像配置片段</h2><p>WorkBuddy 写入 <code>settings.xml</code> 的 <code>&lt;mirrors></code> 节点大致是：</p><pre><code class=language-xml>&lt;mirror&gt;
+  &lt;id&gt;aliyunmaven&lt;/id&gt;
+  &lt;name&gt;阿里云公共仓库&lt;/name&gt;
+  &lt;url&gt;https://maven.aliyun.com/repository/public&lt;/url&gt;
+  &lt;mirrorOf&gt;central&lt;/mirrorOf&gt;
+&lt;/mirror&gt;
+</code></pre><p>这一步很关键，Spring Boot 首次构建要下载上百个依赖，不配国内镜像很容易卡住。</p><h2 id=3-验证结果-1>3. 验证结果</h2><pre><code class=language-bat>mvn -v
+</code></pre><pre><code class=language-text>Apache Maven 3.9.x (...)
+Maven home: D:\dev\apache-maven-3.9.x
+Java version: 17.0.x, vendor: Eclipse Adoptium
+</code></pre><p>输出里同时能看到 <strong>Maven 版本</strong>和<strong>Java 17</strong>，说明两者已经正确关联。</p><h1 id=四第三句提示词安装-mysql-并初始化数据库>四、第三句提示词：安装 MySQL 并初始化数据库</h1><h2 id=1-提示词-1>1. 提示词</h2><pre><code class=language-text>请帮我安装并初始化 MySQL，要求如下：
+1. 先检查是否已安装（mysql --version、服务状态），未安装则安装 MySQL 8.0 稳定版，
+   优先用包管理器（Windows: winget，macOS: brew）。
+2. 安装完成后启动 MySQL 服务，并设置为开机自启，确认监听 3306 端口。
+3. root 密码由我在终端里手动输入，不要把密码写进任何文件、代码或对话记录。
+4. 创建数据库 workbuddy_demo（utf8mb4 字符集），再创建一个只允许本机连接的
+   专用账号 wb_demo；账号信息写入本地 .env，并确认 .env 已加入 .gitignore。
+5. 执行 SELECT VERSION(); 和 SHOW DATABASES; 验证连接，把结果贴给我。
+6. 把 MySQL 版本、端口和验证命令追加到 env-check.md。
+</code></pre><h2 id=2-为什么要这样写提示词>2. 为什么要这样写提示词</h2><ul><li><strong>「先检查再安装」</strong>：避免重复安装、覆盖本机已有的数据库。</li><li><strong>「密码手动输入」</strong>：AI 会忠实记录对话内容，密码一旦出现在提示词或生成文件里就有泄露风险；写进 <code>.env</code> 并加入 <code>.gitignore</code> 是基本习惯。</li><li><strong>「专用账号 + 仅本机连接」</strong>：项目用 <code>wb_demo</code> 连库，而不是直接用 root。</li></ul><h2 id=3-验证结果-2>3. 验证结果</h2><pre><code class=language-bat>mysql --version
+mysql -u wb_demo -p -e &quot;SELECT VERSION(); SHOW DATABASES;&quot;
+</code></pre><pre><code class=language-text>mysql  Ver 8.0.xx for Win64 on x86_64
++--------------------+
+| Database           |
++--------------------+
+| information_schema |
+| workbuddy_demo     |
++--------------------+
+</code></pre><p>看到 <code>workbuddy_demo</code> 即初始化成功。至此，<strong>JDK + Maven + MySQL 三件套全部由提示词部署完成</strong>，你全程没有手动下载过一个安装包。</p><h1 id=五第四句提示词生成-spring-boot-web-项目并运行>五、第四句提示词：生成 Spring Boot Web 项目并运行</h1><h2 id=1-提示词完整需求一次说清>1. 提示词（完整需求一次说清）</h2><pre><code class=language-text>请在我当前打开的文件夹里创建一个可以直接运行的 Spring Boot Web 项目，要求：
+1. 使用 Maven 构建，Java 17，Spring Boot 3.x 稳定版，groupId=com.example，
+   artifactId=workbuddy-hello-web，只依赖 spring-boot-starter-web 和 starter-test。
+2. 服务端口 8080，提供两个接口：
+   - GET / 返回 JSON：{&quot;message&quot;:&quot;Hello, WorkBuddy!&quot;,&quot;status&quot;:&quot;running&quot;}
+   - GET /hello?name=xxx 返回 JSON：{&quot;message&quot;:&quot;Hello, xxx!&quot;,&quot;from&quot;:&quot;Spring Boot + WorkBuddy&quot;}
+3. 生成标准目录结构、pom.xml、启动类、Controller、application.properties 和 README.md，
+   README 里写清楚启动方式和访问地址。
+4. 生成后先执行 mvn clean package -DskipTests 确认编译通过，
+   再执行 mvn spring-boot:run 把项目启动起来。
+5. 启动成功后用 curl 分别访问两个接口，把返回结果贴给我，并告诉我浏览器访问地址。
+6. 如果 8080 端口被占用，自动改用 8081，并在 README 中说明。
+</code></pre><h2 id=2-生成的项目结构>2. 生成的项目结构</h2><pre><code class=language-text>workbuddy-hello-web/
+├── pom.xml
+├── README.md
+└── src
+    ├── main
+    │   ├── java/com/example/demo
+    │   │   ├── WorkbuddyHelloWebApplication.java
+    │   │   └── HelloController.java
+    │   └── resources
+    │       └── application.properties
+    └── test
+        └── java/com/example/demo
+            └── WorkbuddyHelloWebApplicationTests.java
+</code></pre><h2 id=3-关键代码>3. 关键代码</h2><p><strong>pom.xml</strong>（继承 starter-parent，版本统一管理）：</p><pre><code class=language-xml>&lt;project xmlns=&quot;http://maven.apache.org/POM/4.0.0&quot;
+         xmlns:xsi=&quot;http://www.w3.org/2001/XMLSchema-instance&quot;
+         xsi:schemaLocation=&quot;http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd&quot;&gt;
+    &lt;modelVersion&gt;4.0.0&lt;/modelVersion&gt;
+
+    &lt;parent&gt;
+        &lt;groupId&gt;org.springframework.boot&lt;/groupId&gt;
+        &lt;artifactId&gt;spring-boot-starter-parent&lt;/artifactId&gt;
+        &lt;version&gt;3.3.5&lt;/version&gt;
+        &lt;relativePath/&gt;
+    &lt;/parent&gt;
+
+    &lt;groupId&gt;com.example&lt;/groupId&gt;
+    &lt;artifactId&gt;workbuddy-hello-web&lt;/artifactId&gt;
+    &lt;version&gt;0.0.1-SNAPSHOT&lt;/version&gt;
+
+    &lt;properties&gt;
+        &lt;java.version&gt;17&lt;/java.version&gt;
+    &lt;/properties&gt;
+
+    &lt;dependencies&gt;
+        &lt;dependency&gt;
+            &lt;groupId&gt;org.springframework.boot&lt;/groupId&gt;
+            &lt;artifactId&gt;spring-boot-starter-web&lt;/artifactId&gt;
+        &lt;/dependency&gt;
+        &lt;dependency&gt;
+            &lt;groupId&gt;org.springframework.boot&lt;/groupId&gt;
+            &lt;artifactId&gt;spring-boot-starter-test&lt;/artifactId&gt;
+            &lt;scope&gt;test&lt;/scope&gt;
+        &lt;/dependency&gt;
+    &lt;/dependencies&gt;
+
+    &lt;build&gt;
+        &lt;plugins&gt;
+            &lt;plugin&gt;
+                &lt;groupId&gt;org.springframework.boot&lt;/groupId&gt;
+                &lt;artifactId&gt;spring-boot-maven-plugin&lt;/artifactId&gt;
+            &lt;/plugin&gt;
+        &lt;/plugins&gt;
+    &lt;/build&gt;
+&lt;/project&gt;
+</code></pre><p><strong>启动类</strong> <code>WorkbuddyHelloWebApplication.java</code>：</p><pre><code class=language-java>package com.example.demo;
+
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+
+@SpringBootApplication
+public class WorkbuddyHelloWebApplication {
+    public static void main(String[] args) {
+        SpringApplication.run(WorkbuddyHelloWebApplication.class, args);
+    }
+}
+</code></pre><p><strong>接口类</strong> <code>HelloController.java</code>：</p><pre><code class=language-java>package com.example.demo;
+
+import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.RequestParam;
+import org.springframework.web.bind.annotation.RestController;
+
+import java.util.LinkedHashMap;
+import java.util.Map;
+
+@RestController
+public class HelloController {
+
+    @GetMapping(&quot;/&quot;)
+    public Map&lt;String, Object&gt; index() {
+        Map&lt;String, Object&gt; result = new LinkedHashMap&lt;&gt;();
+        result.put(&quot;message&quot;, &quot;Hello, WorkBuddy!&quot;);
+        result.put(&quot;status&quot;, &quot;running&quot;);
+        return result;
+    }
+
+    @GetMapping(&quot;/hello&quot;)
+    public Map&lt;String, Object&gt; hello(
+            @RequestParam(value = &quot;name&quot;, defaultValue = &quot;World&quot;) String name) {
+        Map&lt;String, Object&gt; result = new LinkedHashMap&lt;&gt;();
+        result.put(&quot;message&quot;, &quot;Hello, &quot; + name + &quot;!&quot;);
+        result.put(&quot;from&quot;, &quot;Spring Boot + WorkBuddy&quot;);
+        return result;
+    }
+}
+</code></pre><p><strong>配置</strong> <code>application.properties</code>：</p><pre><code class=language-properties>server.port=8080
+spring.application.name=workbuddy-hello-web
+</code></pre><h2 id=4-启动与验证>4. 启动与验证</h2><p>WorkBuddy 会执行并在对话中贴出启动日志：</p><pre><code class=language-bat>mvn spring-boot:run
+</code></pre><p>看到 <code>Tomcat started on port 8080</code> 和 <code>Started WorkbuddyHelloWebApplication</code> 即启动成功。随后用 curl 验证：</p><pre><code class=language-bat>curl &quot;http://localhost:8080/&quot;
+curl &quot;http://localhost:8080/hello?name=WorkBuddy&quot;
+</code></pre><p>返回结果：</p><pre><code class=language-json>{&quot;message&quot;:&quot;Hello, WorkBuddy!&quot;,&quot;status&quot;:&quot;running&quot;}
+{&quot;message&quot;:&quot;Hello, WorkBuddy!&quot;,&quot;from&quot;:&quot;Spring Boot + WorkBuddy&quot;}
+</code></pre><p>浏览器打开 <a href="http://localhost:8080/hello?name=WorkBuddy" target=_blank>http://localhost:8080/hello?name=WorkBuddy</a>，就能看到同样的 JSON。一个由提示词生成的 Spring Boot Web 项目，到这里已经真正跑起来了。</p><h2 id=5-继续用提示词迭代把-mysql-用起来>5. 继续用提示词迭代，把 MySQL 用起来</h2><p>项目跑通后不用手动改代码，接着发一句提示词就能扩展功能：</p><pre><code class=language-text>在现有项目里增加一个 GET /students 接口：从 MySQL 的 workbuddy_demo 数据库读取
+student 表（id, name, age），以 JSON 列表返回。请一并补上：
+1. 建表 SQL 与 3 条示例数据；
+2. 引入 spring-boot-starter-jdbc 和 mysql-connector-j 依赖；
+3. 数据源配置读取 .env，不要把数据库密码写进 application.properties 或代码；
+4. 针对 /students 的单元测试；
+5. 更新 README。完成后重新启动项目并 curl 验证接口。
+</code></pre><p>这就是 AI Agent 式编程的优势：<strong>需求用自然语言描述，改代码、改配置、跑测试、验证结果由它闭环完成</strong>。</p><h1 id=六常见报错与排查提示词>六、常见报错与排查提示词</h1><p>遇到失败不用自己搜索，把完整报错贴给 WorkBuddy 即可。通用模板：</p><pre><code class=language-text>我执行（这里填命令，例如 mvn spring-boot:run）时出现以下报错，
+请分析原因、给出修复方案，并直接修改相关文件后重新运行验证：
+（粘贴完整报错日志，不要截断）
+</code></pre><p>几种高频情况：</p><table><thead><tr><th>现象</th><th>常见原因</th><th>一句话提示词</th></tr></thead><tbody><tr><td><code>'java' 不是内部或外部命令</code></td><td>JAVA_HOME / Path 未生效</td><td>帮我修复 Java 环境变量并重新验证</td></tr><tr><td><code>mvn -v</code> 报 JAVA_HOME 错误</td><td>指向了 JRE 或路径写错</td><td>检查 JAVA_HOME 是否指向 JDK 目录并修正</td></tr><tr><td>依赖下载极慢或超时</td><td>未配国内镜像</td><td>帮我配置阿里云 Maven 镜像后重新构建</td></tr><tr><td><code>Port 8080 was already in use</code></td><td>端口被占用</td><td>找出占用 8080 的进程，或把项目改到 8081</td></tr><tr><td><code>Communications link failure</code></td><td>MySQL 服务未启动 / 密码错误</td><td>检查 MySQL 服务状态并用 .env 里的账号测试连接</td></tr></tbody></table><h1 id=七写好提示词的几个小技巧>七、写好提示词的几个小技巧</h1><p>结合上面的实操，总结四条经验：</p><ol><li><strong>说清目标 + 环境 + 版本 + 验收方式</strong>。比如「安装 JDK 17」比「装个 Java」可靠得多，加上「执行 <code>java -version</code> 并把输出给我」，AI 才会真正验证而不是想当然地报告成功。</li><li><strong>一次一件事，逐步确认</strong>。装 JDK、装 Maven、装 MySQL、建项目分四轮对话，出问题容易定位；不放心时先用 Plan 模式让它给方案。</li><li><strong>明确禁止项和边界</strong>。「先备份再改配置」「不要删除已有 JDK」「密码不要写进文件」这类约束能避免误伤本机环境。</li><li><strong>AI 生成的代码一定要自己读一遍</strong>。WorkBuddy 负责把事情做完，理解项目结构、接口逻辑和数据库配置仍然是你的功课，尤其是课程作业和毕业设计。</li></ol><h1 id=八总结>八、总结</h1><p>本文从<strong>邀请链接下载 WorkBuddy</strong> 开始，只用了四段提示词：</p><ol><li>部署 JDK 17 并配置 <code>JAVA_HOME</code>；</li><li>安装 Maven 3.9 并配置阿里云镜像；</li><li>安装 MySQL 8.0、建库建账号、做好密码隔离；</li><li>生成 Spring Boot 3 Web 项目，<code>mvn spring-boot:run</code> 启动并 curl 验证接口。</li></ol><p>传统做法要查四份安装教程、反复配环境变量、手动建工程；换成 WorkBuddy 之后，<strong>你负责描述需求和验收结果，它负责规划、执行、排错和交付</strong>。同样的思路还可以迁移到 Python 数据分析环境、Node.js 前端项目、课程设计脚手架等几乎所有「搭环境 + 起项目」的场景。</p><blockquote><p>再次放上邀请链接，欢迎下载体验：<a href="https://www.workbuddy.cn/events/invite?inviteCode=h4wsuwx9r" target=_blank><a href="https://www.workbuddy.cn/events/invite?inviteCode=h4wsuwx9r">https://www.workbuddy.cn/events/invite?inviteCode=h4wsuwx9r</a></a></p></blockquote></div><div class=my-4><a href=/tags/ai/ class="inline-block bg-tertiary-bg text-sm rounded px-3 py-1 my-1 mr-2 hover:text-eureka">#AI</a>
+<a href=/tags/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD/ class="inline-block bg-tertiary-bg text-sm rounded px-3 py-1 my-1 mr-2 hover:text-eureka">#人工智能</a>
+<a href=/tags/workbuddy/ class="inline-block bg-tertiary-bg text-sm rounded px-3 py-1 my-1 mr-2 hover:text-eureka">#workbuddy</a></div><div id=btmQrcode></div><p style=text-align:center>扫码或长按识别访问</p><script src=/static/js/qrcode.min.js></script><script type=text/javascript>function getURL(){var url=window.location.href;if(window.location.hash!=""){url=url.substring(0,url.indexOf("#"));}
+return url;}
+new QRCode(document.getElementById("btmQrcode"),{text:getURL(),width:192,height:192,colorDark:"#000000",colorLight:"#ffffff",correctLevel:QRCode.CorrectLevel.H});</script><div class="flex flex-col md:flex-row md:justify-between -mx-2 mt-4 px-2 pt-4 border-t"><div id=presec><span class="block font-bold">上一页</span>
+<a href=/docs/ai-tools/ai-01-codex-ccswitch/ class=block>Codex、Codex Cli安装，接入DeepSeek V4进行编程</a></div><div id=nextsec class="md:text-right mt-4 md:mt-0"></div></div></div><aside class="hidden xl:block xl:w-72 2xl:w-80 flex-none pb-8"><div class="sticky top-16 z-10 hidden xl:block px-3 2xl:px-4 py-3 bg-secondary-bg pt-16"><span class="text-base font-semibold">本页内容</span></div><div id=doc-toc class="sticky-toc hidden xl:block px-3 2xl:px-4 pb-6 pt-10 -mt-10 border-l"><nav id=TableOfContents><ul><li><a href=#一下载安装-workbuddy附邀请链接>一、下载安装 WorkBuddy（附邀请链接）</a><ul><li><a href=#1-通过邀请链接下载领取新人积分>1. 通过邀请链接下载，领取新人积分</a></li><li><a href=#2-选择对应系统的版本>2. 选择对应系统的版本</a></li><li><a href=#3-安装与登录>3. 安装与登录</a></li><li><a href=#4-开始之前两个关键设置>4. 开始之前：两个关键设置</a></li></ul></li><li><a href=#二第一句提示词部署-java-开发环境jdk>二、第一句提示词：部署 Java 开发环境（JDK）</a><ul><li><a href=#1-复制这段提示词发给-workbuddy>1. 复制这段提示词发给 WorkBuddy</a></li><li><a href=#2-workbuddy-会自动完成什么>2. WorkBuddy 会自动完成什么</a></li><li><a href=#3-验证结果>3. 验证结果</a></li></ul></li><li><a href=#三第二句提示词安装-maven-并配置国内镜像>三、第二句提示词：安装 Maven 并配置国内镜像</a><ul><li><a href=#1-提示词>1. 提示词</a></li><li><a href=#2-镜像配置片段>2. 镜像配置片段</a></li><li><a href=#3-验证结果-1>3. 验证结果</a></li></ul></li><li><a href=#四第三句提示词安装-mysql-并初始化数据库>四、第三句提示词：安装 MySQL 并初始化数据库</a><ul><li><a href=#1-提示词-1>1. 提示词</a></li><li><a href=#2-为什么要这样写提示词>2. 为什么要这样写提示词</a></li><li><a href=#3-验证结果-2>3. 验证结果</a></li></ul></li><li><a href=#五第四句提示词生成-spring-boot-web-项目并运行>五、第四句提示词：生成 Spring Boot Web 项目并运行</a><ul><li><a href=#1-提示词完整需求一次说清>1. 提示词（完整需求一次说清）</a></li><li><a href=#2-生成的项目结构>2. 生成的项目结构</a></li><li><a href=#3-关键代码>3. 关键代码</a></li><li><a href=#4-启动与验证>4. 启动与验证</a></li><li><a href=#5-继续用提示词迭代把-mysql-用起来>5. 继续用提示词迭代，把 MySQL 用起来</a></li></ul></li><li><a href=#六常见报错与排查提示词>六、常见报错与排查提示词</a></li><li><a href=#七写好提示词的几个小技巧>七、写好提示词的几个小技巧</a></li><li><a href=#八总结>八、总结</a></li></ul></nav></div><script>window.addEventListener('DOMContentLoaded',()=>{enableStickyToc();});</script></aside></div></div></div><div id=outerdiv><div id=innerdiv><img id=bigimg src></div></div><div id=popOuterDiv><div id=popDiv style=display:none><div class=close><span onclick="$('#popDiv').hide();"></span></div><p id=popCtn></p></div></div><div id=nav_top_icon style=display:none></div><div id=list_note_icon></div><script>$(function(){var scrollTop=$(window).scrollTop();if(scrollTop>0){$("#nav_top_icon").show(200);}
+window.onscroll=function(){scrollTop=$(window).scrollTop();if(scrollTop==0){$("#nav_top_icon").hide(200);}else{$("#nav_top_icon").show(200);}}
+$("#nav_top_icon").click(function(){$("body,html").animate({scrollTop:0},500);});$("#list_note_icon").click(function(){$("#popOuterDiv").toggle();$("#popDiv").slideToggle();$("#popCtn").html($("#TableOfContents").html());})
+$("#popOuterDiv").click(function(){$("#popOuterDiv").hide();$("#popDiv").slideUp();})});document.addEventListener('DOMContentLoaded',()=>{hljs.highlightAll();hljs.initLineNumbersOnLoad({singleLine:true});changeSidebarHeight();switchDocToc();$("img").css("cursor:pointer")
+$("img").click(function(){var _this=$(this);imgShow("#outerdiv","#innerdiv","#bigimg",_this);});$("ol").each(function(index){if(/\d{1,4}/.test($(this).attr("start"))){let idx=parseInt($(this).attr("start"));let lis=$(this).find("li");if(lis.length>0){lis.each(function(index){$(this).attr("id","step"+(idx+index));});}else{$(this).attr("id","step"+idx);}}});});</script><script src=/static/js/clipboard.min.js></script><script src=/static/js/codecopy.bundle.js?22></script></div></div></main><footer class=pl-scrollbar><div class="w-full max-w-screen-xl mx-auto"><div class="text-center p-6 pin-b"><p class="text-sm text-tertiary-text"></p></div></div></footer></body></html>
